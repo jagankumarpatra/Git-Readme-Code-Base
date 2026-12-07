@@ -1,104 +1,119 @@
-# Hi there, I'm [Jagan Kumar Patra](https://jaganpatra-iota.vercel.app/)  👋
+<div align="center">
 
-**Full-stack Mobile & Backend Developer | Flutter · Node.js · AWS**
+# Jagan Kumar Patra
 
-I build reliable mobile experiences and scalable backend systems that serve real users in production. Currently focused on backend development with Node.js, TypeScript, and AWS serverless architecture, with strong mobile development expertise in Flutter.
+### Backend Engineer · Mobile Developer · Product Builder
 
----
+**I build the systems behind useful products — from APIs and event-driven workflows to mobile experiences.**
 
-## 🚀 Tech Stack
+[Portfolio](https://jaganpatra-iota.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jagan-kumar-patra/) &nbsp;·&nbsp; [Email](mailto:patrajagankumar2002@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/patrajagankumar/)
 
-| Domain | Technologies |
-|--------|-------------|
-| **Backend & APIs** | Node.js, TypeScript, Express, REST APIs, JWT Auth |
-| **Mobile Development** | Flutter, Dart, Provider, Firebase Auth, Deep Linking, GPS Integration |
-| **Cloud & DevOps** | AWS (Lambda, API Gateway, S3, SQS/SNS), Serverless Framework |
-| **Databases** | MongoDB, MySQL |
-| **Payment Integration** | Razorpay, Cashfree, Easebuzz |
-| **Tools & Platforms** | Git, Firebase, Postman |
+`Node.js` &nbsp; `TypeScript` &nbsp; `AWS` &nbsp; `Flutter` &nbsp; `MongoDB`
+
+</div>
 
 ---
 
-## 💼 Professional Experience (2 YOE)
+## A little about me
 
-### Backend Developer — Runo
-**Oct 2025 - Present**
-- Implement backend logic for score-based filters, status tracking and call-analysis enhancements per PRDs
-- Built multi-select filter logic and call score data pipelines with thorough backend testing and edge-case handling
-- Perform schema-level changes (enums, CallAnalysisStatusTypes) to support new feature rollouts
-- Ship PRD-backed features with comprehensive testing and zero production incidents
+I'm a developer based in Hyderabad, working across backend services and mobile applications. I enjoy turning product requirements into reliable APIs, thoughtful data flows and experiences that solve real problems.
 
-### Associate Consultant — Flutter Developer, Invincix Solutions
-**Jun 2024 - Oct 2025**
-- Maintained and enhanced a live subscription-based milk delivery app serving 14K+ active users
-- Integrated multiple payment gateways (Razorpay, Cashfree, Easebuzz) and built GPS-based delivery tracking with driver validation flows
-- Improved REST API performance by ~25% through optimized parsing and response caching
-- Implemented deep linking and Firebase Auth; collaborated with backend team to optimize data sync
+My work spans **Node.js and TypeScript backends**, **AWS serverless workflows**, and **Flutter applications** — including authentication, payments and production feature delivery.
+
+## Work that shaped my approach
+
+| | Experience | What I worked on |
+| :--- | :--- | :--- |
+| **01** | **Backend Developer · Runo**<br>Oct 2025 onwards | Backend features for call analysis, score-based filters and status tracking; schema changes, testing and edge cases. |
+| **02** | **Associate Consultant / Flutter Developer · Invincix Solutions**<br>Jun 2024 – Oct 2025 | Subscription-based delivery app, payment integrations, GPS-based delivery flows, authentication and deep links. |
+
+At Invincix, my work supported an app serving **14K+ active users** and included API response improvements reported at **~25%** through parsing and caching work.
+
+## Selected builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎟️ [TicketPlus](https://github.com/jagankumarpatra/TicketPlus)
+
+**A ticketing system built around the challenges of booking together.**
+
+Explore atomic seat holds, split-pay coordination, realtime availability, payment integrations and QR check-in across independently deployed services.
+
+`TypeScript` · `Next.js` · `MongoDB` · `Redis` · `Socket.IO`
+
+[Architecture & repositories →](https://github.com/jagankumarpatra/TicketPlus)
+
+<sub>Active development. Payment/refund verification and parts of the customer experience remain in progress.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ [BeamDrop](https://github.com/jagankumarpatra/BeamDrop)
+
+**A browser-to-browser sharing prototype.**
+
+Pair devices with a room code, negotiate a connection and transfer files through a WebRTC data channel, with receiver approval and hash verification.
+
+`Next.js` · `TypeScript` · `WebRTC` · `WebSocket`
+
+[Explore the project →](https://github.com/jagankumarpatra/BeamDrop) · [Open app →](https://jagankumarpatra.github.io/BeamDrop/)
+
+<sub>Prototype: network reachability and large-file support have known limits.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 [ContractFlow](https://github.com/jagankumarpatra/ContractFlow)
+
+**A backend for managing the lifecycle of contracts.**
+
+An API exploring tenant-scoped access, contract status transitions, background processing and AI-assisted clause analysis.
+
+`Python` · `FastAPI` · `PostgreSQL` · `Redis` · `Celery`
+
+[Explore the API →](https://github.com/jagankumarpatra/ContractFlow)
+
+</td>
+<td width="50%" valign="top">
+
+### 💉 [CoWin Portal](https://github.com/jagankumarpatra/CoWin-Portal)
+
+**A vaccination registration and booking project.**
+
+An opportunity to explore registration workflows, authentication and the backend design behind appointment-based systems.
+
+[View repository →](https://github.com/jagankumarpatra/CoWin-Portal)
+
+</td>
+</tr>
+</table>
+
+## My toolkit
+
+| Area | Technologies and practices |
+| :--- | :--- |
+| **Backend** | Node.js, TypeScript, Express, REST APIs, authentication and authorization |
+| **Mobile** | Flutter, Dart, Provider, Firebase Auth, deep linking, GPS integration |
+| **Cloud & asynchronous workflows** | AWS Lambda, API Gateway, S3, SQS, SNS, Serverless Framework |
+| **Data & realtime** | MongoDB, MySQL, Redis, WebSocket, Socket.IO |
+| **Product integrations** | Razorpay, Cashfree, Easebuzz, Firebase |
+| **Also exploring** | Python, FastAPI, PostgreSQL, Celery, WebRTC |
+
+## Education
+
+**B.Tech · Silicon Institute of Technology**  
+Bhubaneswar, India · 2020–2024 · CGPA: **9.35 / 10**
 
 ---
 
-## 🛠️ Key Highlights
-- **Production Experience:** Maintained a subscription-based Flutter app with 14K+ users in production
-- **Performance Optimization:** Improved API response times by ~25% through targeted caching strategies
-- **Cloud Architecture:** Hands-on experience with AWS serverless patterns (Lambda, SQS/SNS, S3)
-- **Payment Systems:** Integrated 3 payment gateways with robust error handling and transaction tracking
-- **Full-Stack Capability:** Comfortable working across mobile (Flutter) and backend (Node.js/TypeScript) stacks
+<div align="center">
 
----
+**Interested in backend engineering, distributed systems and building products people enjoy using.**
 
-## 📂 Selected Projects
+[Let's connect on LinkedIn](https://www.linkedin.com/in/jagan-kumar-patra/) · [Email me](mailto:patrajagankumar2002@gmail.com)
 
-### Vaccine Registration API
-**Tech Stack:** Node.js, TypeScript, AWS (Lambda, S3, SQS/SNS), MongoDB
-
-CoWIN-inspired backend system with secure registration, slot booking, JWT role-based authentication, serverless Lambda functions, S3 storage and SQS/SNS event-driven workflows.
-
-🔗 [View Repository](https://github.com/jagankumarpatra/vaccine-registration-api)
-
-**Key Features:**
-- JWT-based role authentication (Admin/User)
-- Slot booking system with conflict prevention
-- Event-driven architecture using SQS/SNS
-- S3 integration for document storage
-
----
-
-### Movie Booking App
-**Tech Stack:** Flutter, Dart, Razorpay, Provider
-
-Responsive movie booking application with authentication, payment processing, and optimized booking experience.
-
-🔗 [View Repository](https://github.com/jagankumarpatra/movie-booking-app)
-
-**Key Features:**
-- Razorpay payment integration
-- Provider state management
-- Seat selection and booking flow
-- Firebase authentication
-
----
-
-## 🎓 Education
-
-**Silicon Institute of Technology** — Bachelor of Technology
-**CGPA:** 9.35/10.0  
-Bhubaneswar, Odisha, India · Jul 2020 - Jul 2024
-
-**Relevant Coursework:** Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems
-
----
-
-## 📫 Connect with Me
-
-- **Email:** [patrajagankumar2002@gmail.com](mailto:patrajagankumar2002@gmail.com)
-- **Phone:** +91 8637249203
-- **Location:** Hyderabad, India (Open to relocation)
-- **LinkedIn:** [linkedin.com/in/jagan-kumar-patra](https://www.linkedin.com/in/jagan-kumar-patra/)
-- **GitHub:** [github.com/jagankumarpatra](https://github.com/jagankumarpatra)
-- **LeetCode:** [leetcode.com/u/patrajagankumar](https://leetcode.com/u/patrajagankumar/)
-
----
-
-💡 **Open to Backend Developer and Full-Stack Mobile roles** | Passionate about building scalable systems and delightful user experiences
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
